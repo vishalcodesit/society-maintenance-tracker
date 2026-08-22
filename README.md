@@ -4,6 +4,14 @@ A full-stack platform for apartment societies to raise, track, and resolve maint
 complaints — with photo evidence, priority/status workflows, a full audit history,
 overdue detection, a pinned notice board, an admin dashboard, and email notifications.
 
+**Live demo**: https://society-maintenance-tracker-two-xi.vercel.app
+(backend API: https://society-maintenance-tracker-kxm5.onrender.com — free tier, may take
+30-50s to wake up on the first request after inactivity)
+
+Demo accounts:
+- Admin — `admin@society.local` / `Admin@123`
+- Resident — `resident@society.local` / `Resident@123`
+
 ## Tech Stack
 
 | Layer     | Choice                                                            |
